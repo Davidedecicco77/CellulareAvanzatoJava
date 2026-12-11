@@ -27,6 +27,9 @@ public class GestoreChiamate {
 	}
 	
 	public void chiama(String numero, int minuti) {
+		if (!puoChiamare()) {
+			return;
+		}
 		
 		double costo = (minuti * cell.getTariffa()) / 100;
 		System.out.println("Stai chiamando " + numero + "...");
